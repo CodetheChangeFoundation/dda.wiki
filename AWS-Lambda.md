@@ -1,0 +1,1 @@
+AWS Lambda - serverless compute service that automatically manages compute resources. It can run code ("Lambda function") in response to HTTP requests via Amazon API Gateway, among other events. A Lambda function is ready to run as soon as it's triggered. 
