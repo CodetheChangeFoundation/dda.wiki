@@ -7,9 +7,6 @@ dda
 **Master username**
 codethechange
 
-**Master password**
-codeischange
-
 **Port**
 3306
 
