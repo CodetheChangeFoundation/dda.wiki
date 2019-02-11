@@ -1,0 +1,25 @@
+Useful Links : 
+Documentation : https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html
+
+DDA – AWS Cognito settings
+
+* Email address or phone number - Users can use an email address or phone number as their "username" to sign up and sign in.
+* Allow email for sign in
+* Thought this would be the easiest for users, cause they don’t need to remember a username specific to the app
+* Required Attributes : 
+# Address
+# Birthdate
+# Email
+# Name
+* Password Requirements – 8 Characters
+# Require numbers
+# Require special character
+# Require uppercase letters
+# *Require lowercase letters
+* Users allowed to sign themselves up
+* Multi-Factor Authentication (MFA) required,Time-based One-time Password
+* Emails need to be verified
+
+* TO-DO : 
+# App clients
+# Triggers
