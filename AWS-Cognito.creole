@@ -23,3 +23,6 @@ DDA – AWS Cognito settings
 * TO-DO : 
 # App clients
 # Triggers
+
+Similar to what we are tring to do?
+https://github.com/aws-amplify/amplify-js/issues/661
