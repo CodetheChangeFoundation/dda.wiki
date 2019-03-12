@@ -1,28 +1,19 @@
-Useful Links : 
-Documentation : https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html
+Amazon Cognito Documentation : https://docs.aws.amazon.com/cognito/latest/developerguide/what-is-amazon-cognito.html
+
+DDA User Pool Settings
+- Can be viewed by logging into the AWS Console, in the Cognito Dashboard.
+- There are 2 user groups/roles: admin and employer.
+- "User" role does not need group since they have no special privileges.
 
 DDA – AWS Cognito settings
+* Required fields for sign-up: email, password
+* Use email for sign in
 
-* Email address or phone number - Users can use an email address or phone number as their "username" to sign up and sign in.
-* Allow email for sign in
-* Thought this would be the easiest for users, cause they don’t need to remember a username specific to the app
-* Required Attributes : 
-# Address
-# Birthdate
-# Email
-# Name
 * Password Requirements – 8 Characters
 # Require numbers
 # Require special character
 # Require uppercase letters
-# *Require lowercase letters
-* Users allowed to sign themselves up
-* Multi-Factor Authentication (MFA) required,Time-based One-time Password
-* Emails need to be verified
+# Require lowercase letters
+* Accounts are verified with a verification link, sent to the sign-up email
 
-* TO-DO : 
-# App clients
-# Triggers
-
-Similar to what we are tring to do?
-https://github.com/aws-amplify/amplify-js/issues/661
+Our app uses the [[https://aws-amplify.github.io/docs/js/authentication|AWS Amplify Authentication API]] for sign-up, sign-in, and sign-out flow.
