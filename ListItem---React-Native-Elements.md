@@ -1,7 +1,8 @@
 # Importing ListItem 
 ListItem is a Component from React Native Elements. To import, place this at the top of your screen file. 
 `import { ListItem } from 'react-native-elements';`
-# Implementing using FlatList (No Checkboxes or Chevrons)
+
+# Implementing ListItem using FlatList (No Checkboxes or Chevrons)
 FlatList is an interface that renders simple, flat lists. ListItem's props can be seen [here](https://react-native-training.github.io/react-native-elements/docs/listitem.html).
 ```
 keyExtractor = (item, index) => index.toString();
