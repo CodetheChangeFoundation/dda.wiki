@@ -1,8 +1,8 @@
 # Importing ListItem 
-ListItem is an element from React Native Elements. To import, place this at the top of your screen file. 
+ListItem is a Component from React Native Elements. To import, place this at the top of your screen file. 
 `import { ListItem } from 'react-native-elements';`
 # Implementing using FlatList (No Checkboxes or Chevrons)
-To implement using FlatList.
+FlatList is an interface that renders simple, flat lists. ListItem's props can be seen [here](https://react-native-training.github.io/react-native-elements/docs/listitem.html).
 ```
 keyExtractor = (item, index) => index.toString();
 renderItem = ({ item }) => (
@@ -22,12 +22,13 @@ renderItem = ({ item }) => (
 ```
 
 # Implementing ListItem using FlatList with Checkboxes and Chevron
+To add a Checkbox in the ListItem, we have to implement the CheckBox Component. The full list of props are located [here](https://react-native-training.github.io/react-native-elements/docs/checkbox.html#checkbox-props).
 ```
-state = { checked: [], }
+state = { checked: [], } // Need a state for checking the box
 
-press = item => {
-    console.log("This was pressed");
+press = item => {   // The onPress method 
     const { checked } = this.state;
+// These ensures that multiple checkboxes don't all get affected when one is clicked
     if (!checked.includes(item)) {
       this.setState({ checked: [...checked, item] });
   } else {
@@ -38,16 +39,15 @@ press = item => {
 keyExtractor = (item, index) => index.toString();
 renderItem = ({ item }) => (
   <ListItem
-      checkBox= {{
+      checkBox= {{ // CheckBox Props
       checkedIcon: 'circle',
       uncheckedIcon: 'circle',
       checkedColor:'#B6BF00',
       uncheckedColor: '#B6BF80',
-      center: true,
       onPress: () => this.press(item),
       checked: this.state.checked.includes(item),
     }}
-    title={item.name}
+    title={item.yourtitle}
     chevron={true}
   />
 )
@@ -56,7 +56,7 @@ renderItem = ({ item }) => (
       <FlatList
       keyExtractor = {this.keyExtractor}
       data={your_data}
-      extraData={this.state}
+      extraData={this.state} // FlatList will then re-render if the state is changed. 
       renderItem={this.renderItem}
       />
     );
