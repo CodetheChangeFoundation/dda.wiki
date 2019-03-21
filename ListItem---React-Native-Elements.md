@@ -19,6 +19,8 @@ renderItem = ({ item }) => (
       />
     );
   }
+```
+
 # Implementing ListItem using FlatList with Checkboxes and Chevron
 ```
 state = { checked: [], }
