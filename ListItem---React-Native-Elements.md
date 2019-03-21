@@ -62,5 +62,6 @@ renderItem = ({ item }) => (
       />
     );
   }
-
+# Additional Useful Troubleshooting Link
+Multiple Checkboxes being changed when one is clicked: https://github.com/react-native-training/react-native-elements/issues/603#issuecomment-329986069
 
