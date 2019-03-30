@@ -6,5 +6,5 @@
 ## Importing Button
 Button is a Component from React Native Elements. See more about the component [here](https://react-native-training.github.io/react-native-elements/docs/button.html).
 
-To import, place this at the top of your screen file: 
+To import, place this at the top of your file: 
 `import { Button } from 'react-native-elements';`
