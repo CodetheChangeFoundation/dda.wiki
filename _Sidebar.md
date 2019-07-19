@@ -4,7 +4,7 @@ Mockup
 * [Figma Prototype](https://www.figma.com/proto/Fd4eIPx4SkkdKZvGTJ1Lkx/DDA-High-Fidelity-Mockup?node-id=7%3A9158&scaling=scale-down)
 
 Database
-* []()
+* [Database Design](https://github.com/CodetheChangeFoundation/dda/wiki/Database-Design)
 
 API
 * [API Design](https://github.com/CodetheChangeFoundation/dda/wiki/API-Design)
