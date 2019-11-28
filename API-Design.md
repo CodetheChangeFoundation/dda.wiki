@@ -21,3 +21,4 @@
 | Resource | GET | POST | PUT | DELETE|
 | --- | --- | --- | --- | --- |
 | `/employers/{empId}/users` | get all users for {empId} | assign user to {empId} | N/A | remove user from {empId} |
+| `/employers/{empId}/jobs` | get all jobs for {empId} | assign job to {empId} | N/A | remove job from {empId} |
