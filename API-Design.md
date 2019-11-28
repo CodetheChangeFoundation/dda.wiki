@@ -14,11 +14,11 @@
 | `/users/{uid}` | get {uid} | N/A | update {uid} | delete user {uid} |
 | `/users/{uid}/stars` | get stars for {uid} | N/A | update stars for {uid} | N/A |
 | `/users/{uid}/jobs` | get all jobs for {uid} | assign job to {uid} | N/A | remove job from {uid} |
-| `/users/{uid}/employers` | get all employers for {uid} | assign employer to {uid} | N/A | remove employer from {uid} |
+| `/users/{uid}/companies` | get all companies for {uid} | assign company to {uid} | N/A | remove company from {uid} |
 
 
-## Employers
+## Companies
 | Resource | GET | POST | PUT | DELETE|
 | --- | --- | --- | --- | --- |
-| `/employers/{empId}/users` | get all users for {empId} | assign user to {empId} | N/A | remove user from {empId} |
-| `/employers/{empId}/jobs` | get all jobs for {empId} | assign job to {empId} | N/A | remove job from {empId} |
+| `/companies/{companyId}/users` | get all users for {companyId} | assign user to {companyId} | N/A | remove user from {companyId} |
+| `/companies/{companyId}/jobs` | get all jobs for {companyId} | assign job to {companyId} | N/A | remove job from {companyId} |
