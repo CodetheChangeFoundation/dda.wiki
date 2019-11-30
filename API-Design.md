@@ -22,5 +22,5 @@
 | --- | --- | --- | --- | --- |
 | `/companies` | get all companies | create new company | N/A | N/A |
 | `/companies/{companyId}` | get {companyId} | N/A | update {companyId} | delete {companyId} |
-| `/companies/{companyId}/users` | get all users for {companyId} | assign user to {companyId} | N/A | remove user from {companyId} |
+| `/companies/{companyId}/users` | get all users for {companyId} | N/A | N/A | N/A |
 | `/companies/{companyId}/jobs` | get all jobs for {companyId} | assign job to {companyId} | N/A | remove job from {companyId} |
